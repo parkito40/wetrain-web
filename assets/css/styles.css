@@ -1,0 +1,190 @@
+/* =========================================================
+   WeTrain Simulation — estilos
+   Para cambiar la paleta, editá solamente este bloque :root
+   ========================================================= */
+:root {
+  --color-primary: #295E97;        /* azul del texto del logo */
+  --color-primary-dark: #1F3560;   /* azul oscuro de la "w" */
+  --color-secondary: #295E97;
+  --color-accent: #49B8AE;         /* turquesa del logo */
+  --color-accent-dark: #2A7F7A;    /* turquesa oscuro, para texto sobre blanco */
+  --color-ink: #16202C;
+  --color-muted: #526173;
+  --color-surface: #F5F8FA;
+  --color-border: #DCE5EC;
+  --color-whatsapp: #0B7A55;
+  --color-whatsapp-dark: #075E41;
+  --color-error: #B42318;
+  --color-photo: #E4E1DB;          /* fondo cálido detrás de las fotos */
+  --gradient-brand: linear-gradient(90deg, #49B8AE, #295E97);
+  --gradient-band: linear-gradient(120deg, #1F3560 0%, #295E97 65%, #2B6E9E 100%);
+  --shadow-card: 0 1px 2px rgba(31, 53, 96, .05), 0 6px 20px rgba(31, 53, 96, .06);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { font-family: Inter, system-ui, sans-serif; color: var(--color-ink); background: #fff; overflow-wrap: break-word; }
+h1, h2, h3, .font-display { font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif; text-wrap: balance; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; border-radius: 6px; }
+
+.skip-link { position: fixed; left: 16px; top: -80px; z-index: 100; background: #fff; color: var(--color-primary); padding: 12px 18px; border-radius: 8px; }
+.skip-link:focus { top: 16px; }
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 12px 22px; border-radius: 10px; border: 1px solid transparent;
+  font-weight: 600; font-size: 16px; line-height: 1.25; text-align: center;
+  transition: background-color .18s, border-color .18s, color .18s;
+}
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-sm { min-height: 44px; padding: 9px 16px; font-size: 15px; }
+.btn-primary { background-color: var(--color-primary); color: #fff; }
+.btn-primary:hover { background-color: var(--color-primary-dark); }
+.btn-whatsapp { background-color: var(--color-whatsapp); color: #fff; }
+.btn-whatsapp:hover { background-color: var(--color-whatsapp-dark); }
+.btn-outline { background-color: #fff; color: var(--color-primary); border-color: var(--color-border); }
+.btn-outline:hover { border-color: var(--color-primary); }
+.btn-light { background-color: #fff; color: var(--color-primary); }
+.btn-light:hover { background-color: var(--color-surface); }
+.btn[disabled] { opacity: .6; cursor: progress; }
+
+/* ---------- Navegación ---------- */
+.site-header { background: #fff; border-bottom: 1px solid var(--color-border); }
+.nav-link { font-size: 15px; font-weight: 500; color: var(--color-muted); padding: 10px 0; border-bottom: 2px solid transparent; }
+.nav-link:hover { color: var(--color-primary); }
+.nav-link.is-active { color: var(--color-primary); border-bottom-color: var(--color-accent); }
+.logo-img { height: 44px; width: auto; max-width: 190px; object-fit: contain; }
+.logo-text { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: 19px; letter-spacing: -.02em; color: var(--color-primary); line-height: 1.05; white-space: nowrap; }
+.logo-text small { display: block; font-weight: 600; font-size: 13px; letter-spacing: 0; color: var(--color-accent-dark); }
+.logo-plate { display: inline-block; background: #fff; border-radius: 10px; padding: 10px 16px; }
+.lang-switch { display: flex; border: 1px solid var(--color-border); border-radius: 8px; overflow: hidden; }
+.lang-switch button { min-width: 44px; min-height: 44px; font-size: 14px; font-weight: 600; color: var(--color-muted); }
+.lang-switch button[aria-pressed="true"] { background-color: var(--color-primary); color: #fff; }
+
+/* ---------- Títulos de sección ---------- */
+.section { padding: 72px 0; }
+@media (min-width: 1024px) { .section { padding: 88px 0; } }
+.section-title { font-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.4rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.12; color: var(--color-primary-dark); }
+.section-lead { margin-top: 14px; max-width: 62ch; font-size: 17px; line-height: 1.6; color: var(--color-muted); }
+.hero-title { font-size: clamp(2rem, 1.3rem + 2.9vw, 3.3rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; color: var(--color-primary-dark); }
+.eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-dark); }
+.eyebrow::before { content: ""; width: 32px; height: 3px; border-radius: 3px; background: var(--gradient-brand); flex: none; }
+.eyebrow-light { color: #9FE0D9; }
+.eyebrow-light::before { background: #9FE0D9; }
+
+/* ---------- Portada ---------- */
+.hero { background: radial-gradient(circle at 88% 12%, rgba(73, 184, 174, .14), transparent 42%), #fff; }
+.hero-photo { position: relative; isolation: isolate; margin: 0 12px 12px 0; }
+.hero-photo::before { content: ""; position: absolute; z-index: -1; inset: 18px -12px -12px 18px; border-radius: 26px; background: var(--gradient-brand); }
+@media (min-width: 1024px) { .hero-photo { margin: 0 20px 20px 0; } .hero-photo::before { inset: 28px -20px -20px 28px; } }
+.metrics { background: var(--gradient-band); color: #fff; position: relative; }
+.metrics::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--gradient-brand); }
+.metric dt { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.3rem); letter-spacing: -.03em; line-height: 1; }
+.metric dd { margin-top: 6px; font-size: 15px; color: #DCE8F3; }
+@media (min-width: 640px) { .metric { padding: 0 28px; } .metric:first-child { padding-left: 0; } .metric + .metric { border-left: 1px solid rgba(255, 255, 255, .22); } }
+.band-gradient { background: var(--gradient-band); }
+
+/* ---------- Tarjetas ---------- */
+.card { background: #fff; border: 1px solid #E3EAF0; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-card); }
+.card[data-categoria] { transition: box-shadow .2s; }
+.card[data-categoria]:hover { box-shadow: 0 2px 4px rgba(31, 53, 96, .06), 0 14px 34px rgba(31, 53, 96, .12); }
+.check-list { display: grid; gap: 10px; }
+.check-list li { position: relative; padding-left: 26px; color: var(--color-muted); line-height: 1.5; }
+.check-list li::before { content: ""; position: absolute; left: 3px; top: .34em; width: 6px; height: 11px; border: solid var(--color-accent-dark); border-width: 0 2px 2px 0; transform: rotate(42deg); }
+.step-num { font-family: "Plus Jakarta Sans", sans-serif; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 18px; background: linear-gradient(135deg, #49B8AE, #295E97 75%); color: #fff; }
+@media (min-width: 1024px) {
+  .steps li { position: relative; }
+  .steps li:not(:last-child)::before { content: ""; position: absolute; left: 56px; right: -20px; top: 22px; height: 2px; background: var(--color-border); }
+}
+.badge { display: inline-block; font-size: 14px; font-weight: 600; padding: 5px 12px; border-radius: 99px; background: var(--color-accent); color: var(--color-primary-dark); }
+
+/* ---------- Imágenes y fallback ---------- */
+.media { position: relative; overflow: hidden; background: var(--color-photo); }
+.media > img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.media.cover > img { object-fit: cover; }
+/* Fondo de cada foto igual al color de sus bordes: así no se ven franjas.
+   Si agregás una foto nueva, usa el fondo cálido general (--color-photo). */
+.media:has(> img[src$="/ate-completa.jpg"]) { background: #D1CFC7; }
+.media:has(> img[src$="/ate-con-cobertura.jpg"]) { background: #D6CFC2; }
+.media:has(> img[src$="/ate-ensamble.jpg"]) { background: #D2CFC5; }
+.media:has(> img[src$="/crio-endoscopica.jpg"]) { background: #DAD1C2; }
+.media:has(> img[src$="/crio-percutanea.png"]) { background: #E7E8E4; }
+.media:has(> img[src$="/endocamara-1.jpg"]) { background: #D8D8D7; }
+.media:has(> img[src$="/hdc-detalle-1.jpg"]) { background: #D6D2C8; }
+.media:has(> img[src$="/hdc-detalle-2.jpg"]) { background: #CFC7B7; }
+.media:has(> img[src$="/hdc-set-completo.jpg"]) { background: #D0CDC4; }
+.media:has(> img[src$="/instrumental-3mm.jpg"]) { background: #C0CAD1; }
+.media:has(> img[src$="/instrumental-5mm.jpg"]) { background: #ADC1D4; }
+.media:has(> img[src$="/kit-esencial.png"]) { background: #EAF0F5; }
+.media:has(> img[src$="/kit-intermedio.jpg"]) { background: #D1CEC8; }
+.media:has(> img[src$="/mtbox-con-endocamara.jpg"]) { background: #D0D2D2; }
+.media:has(> img[src$="/mtbox-trainer.jpg"]) { background: #EFEDEB; }
+.media:has(> img[src$="/pectus-elevacion-esternal.jpg"]) { background: #E1DED7; }
+.media:has(> img[src$="/pectus-implantes.jpg"]) { background: #DEDCD6; }
+.media:has(> img[src$="/pectus-completo.jpg"]) { background: #F6F6F8; }
+.media-fallback {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; text-align: center;
+  color: var(--color-muted); font-size: 14px; line-height: 1.4;
+  background-color: #EEF4F8;
+  background-image: linear-gradient(#E1EAF1 1px, transparent 1px), linear-gradient(90deg, #E1EAF1 1px, transparent 1px);
+  background-size: 28px 28px; background-position: center;
+}
+.media-fallback::before { content: ""; position: absolute; inset: 14px; border: 1px dashed #A9BDCD; border-radius: 10px; }
+.media-fallback svg { width: 38px; height: 38px; color: var(--color-accent-dark); position: relative; }
+.media-fallback span { position: relative; background: #fff; border: 1px solid var(--color-border); border-radius: 8px; padding: 5px 12px; max-width: 100%; overflow-wrap: anywhere; }
+.thumb { width: 64px; height: 52px; border: 2px solid var(--color-border); border-radius: 8px; }
+.thumb[aria-pressed="true"] { border-color: var(--color-secondary); }
+.thumb .media-fallback { padding: 0; background-size: 14px 14px; }
+.thumb .media-fallback::before, .thumb .media-fallback span { display: none; }
+.thumb .media-fallback svg { width: 22px; height: 22px; }
+
+/* ---------- Tabs y filtros ---------- */
+.pill { min-height: 46px; padding: 10px 18px; border-radius: 10px; border: 1px solid var(--color-border); background-color: #fff; font-weight: 600; font-size: 15px; color: var(--color-muted); white-space: nowrap; }
+.pill:hover { border-color: var(--color-secondary); color: var(--color-primary); }
+.pill[aria-selected="true"], .pill[aria-pressed="true"] { background-color: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in { animation: fade .25s ease-out; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+}
+
+/* ---------- Formulario ---------- */
+.field label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 7px; }
+.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 11px 14px; font-size: 16px; color: var(--color-ink); background-color: #fff; border: 1px solid #8A9BAB; border-radius: 10px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid var(--color-accent); outline-offset: 0; border-color: var(--color-primary); }
+.field [aria-invalid="true"] { border-color: var(--color-error); }
+.field-error { color: var(--color-error); font-size: 14px; margin-top: 6px; }
+.form-status { padding: 14px 16px; border-radius: 10px; background: #E6F5F3; color: #07504D; }
+.form-status.is-error { background: #FDECEA; color: var(--color-error); }
+
+/* ---------- Modal de video ---------- */
+.video-modal { width: min(920px, calc(100vw - 32px)); max-height: calc(100vh - 32px); margin: auto; padding: 0; border: 0; border-radius: 16px; background: #fff; color: var(--color-ink); }
+.video-modal::backdrop { background: rgba(31, 53, 96, .82); }
+.video-frame { aspect-ratio: 16 / 9; background: var(--color-primary-dark); color: #fff; }
+.video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+body.no-scroll { overflow: hidden; }
+
+/* ---------- WhatsApp flotante ---------- */
+.wa-float { position: fixed; z-index: 40; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background-color: var(--color-whatsapp); color: #fff; box-shadow: 0 4px 14px rgba(31, 53, 96, .22); }
+.wa-float:hover { background-color: var(--color-whatsapp-dark); }
+.wa-float svg { width: 28px; height: 28px; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ---------- Alturas de fotos en pantallas grandes ----------
+   Se adaptan al alto de la pantalla para que cada bloque se vea completo */
+@media (min-width: 1024px) {
+  .hero-media { height: min(500px, calc(100vh - 190px)); min-height: 360px; width: auto; }
+  .gym-media { height: min(440px, calc(100vh - 220px)); min-height: 340px; }
+}
+
+/* ---------- Escala general en computadora ----------
+   Achica todo el sitio por igual. 1 = tamaño original; probá entre .85 y 1 */
+@media (min-width: 1024px) { html { zoom: .945; } }
+
+/* ---------- Videos verticales (Shorts) ---------- */
+.video-modal.is-vertical { width: fit-content; min-width: min(360px, calc(100vw - 32px)); }
+.video-frame.is-vertical { aspect-ratio: 9 / 16; height: min(70vh, 640px); max-width: calc(100vw - 32px); margin: 0 auto; }
+
+/* Pectus Hammock: foto muy apaisada, se recorta apenas a los costados para llenar la tarjeta */
+.media:has(> img[src$="/pectus-hammock.jpg"]) > img { object-fit: cover; object-position: 58% 50%; }
