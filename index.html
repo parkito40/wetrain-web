@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WeTrain Simulation | Entrenamiento en Cirugía Mínimamente Invasiva</title>
+<meta name="description" content="Simuladores portátiles y cursos de Cirugía Mínimamente Invasiva, online y presenciales. Armá tu Gimnasio Personal y entrená con feedback de instructores.">
+<link rel="canonical" href="https://wetrainsimulation.com/">
+<meta name="theme-color" content="#295E97">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="WeTrain Simulation">
+<meta property="og:title" content="WeTrain Simulation | Entrenamiento en Cirugía Mínimamente Invasiva">
+<meta property="og:description" content="Simuladores portátiles y cursos de Cirugía Mínimamente Invasiva para entrenar desde cualquier lugar del mundo.">
+<meta property="og:url" content="https://wetrainsimulation.com/">
+<meta property="og:image" content="https://wetrainsimulation.com/assets/images/gimnasio.png">
+<meta property="og:image:alt" content="Gimnasio Personal de WeTrain Simulation">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<script src="assets/js/fallback.js"></script>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = { theme: { extend: { colors: {
+  primary: { DEFAULT: "var(--color-primary)", dark: "var(--color-primary-dark)" },
+  secondary: "var(--color-secondary)",
+  accent: { DEFAULT: "var(--color-accent)", dark: "var(--color-accent-dark)" },
+  ink: "var(--color-ink)", muted: "var(--color-muted)", surface: "var(--color-surface)", line: "var(--color-border)"
+} } } };
+</script>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"WeTrain Simulation","url":"https://wetrainsimulation.com/","logo":"https://wetrainsimulation.com/assets/images/logo.png","email":"soporte@wetrainsimulation.com","telephone":"+5491130211129","sameAs":["https://www.instagram.com/wetrainsimulation","https://www.tiktok.com/@wetrainsimulation"]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 h-[72px] flex items-center justify-between gap-4">
+<a href="#inicio" aria-label="WeTrain Simulation, inicio"><img src="assets/images/logo.png" alt="WeTrain Simulation" class="logo-img" onerror="imgFallback(this)"></a>
+<nav class="hidden xl:flex items-center gap-6" aria-label="Principal">
+<a class="nav-link" href="#nosotros">Nosotros</a>
+<a class="nav-link" href="#gimnasio">Gimnasio Personal</a>
+<a class="nav-link" href="#cursos">Cursos</a>
+<a class="nav-link" href="#simuladores">Simuladores</a>
+<a class="nav-link" href="#instituciones">Instituciones</a>
+<a class="nav-link" href="#contacto">Contacto</a>
+</nav>
+<div class="flex items-center gap-3">
+<div class="hidden xl:block"><div class="lang-switch" role="group" aria-label="Idioma" hidden><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div>
+<a class="btn btn-whatsapp btn-sm hidden sm:inline-flex" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero hacer una consulta."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por WhatsApp</span></a>
+<button id="menu-btn" type="button" class="xl:hidden w-12 h-12 grid place-items-center rounded-lg border border-line text-primary" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<div id="menu-movil" class="xl:hidden border-t border-line bg-white px-4 sm:px-6 py-4 max-h-[calc(100vh-73px)] overflow-y-auto" hidden>
+<nav class="grid" aria-label="Menú móvil">
+<a class="py-3 text-lg font-medium text-primary border-b border-line" href="#nosotros">Nosotros</a>
+<a class="py-3 text-lg font-medium text-primary border-b border-line" href="#gimnasio">Gimnasio Personal</a>
+<a class="py-3 text-lg font-medium text-primary border-b border-line" href="#cursos">Cursos</a>
+<a class="py-3 text-lg font-medium text-primary border-b border-line" href="#simuladores">Simuladores</a>
+<a class="py-3 text-lg font-medium text-primary border-b border-line" href="#instituciones">Instituciones</a>
+<a class="py-3 text-lg font-medium text-primary border-b border-line" href="#contacto">Contacto</a>
+</nav>
+<div class="mt-4 grid gap-3 justify-items-start"><div class="lang-switch" role="group" aria-label="Idioma" hidden><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a class="btn btn-whatsapp w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero hacer una consulta."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por WhatsApp</span></a></div>
+</div>
+</header>
+
+<main id="contenido">
+
+<!-- ===== HERO ===== -->
+<section id="inicio" class="hero">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-16 lg:py-14 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<div class="lg:col-span-6 min-w-0">
+<p class="eyebrow">Simulación quirúrgica</p>
+<h1 class="hero-title">Acelerá tu curva de aprendizaje en Cirugía Mínimamente Invasiva</h1>
+<p class="section-lead">Entrená desde cualquier lugar del mundo: armá tu Gimnasio Personal con simuladores portátiles y cursos online o presenciales.</p>
+<div class="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
+<a class="btn btn-primary" href="#cursos">Ver cursos y simuladores</a>
+<a class="btn btn-outline" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero hacer una consulta."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Hablar por WhatsApp</span></a>
+</div>
+</div>
+<div class="lg:col-span-6 hero-photo lg:justify-self-end">
+<div class="media cover rounded-3xl aspect-[726/834] hero-media"><img src="assets/images/gimnasio.png" alt="Profesional entrenando con el simulador portátil y una notebook en su Gimnasio Personal" fetchpriority="high" onerror="imgFallback(this)"></div>
+</div>
+</div>
+<div class="metrics">
+<dl class="max-w-7xl mx-auto px-4 sm:px-6 py-7 lg:py-8 grid sm:grid-cols-3 gap-6 sm:gap-0">
+<div class="metric"><dt>Desde 2020</dt><dd>Pioneros en cursos online de CMI</dd></div>
+<div class="metric"><dt>+300</dt><dd>Profesionales formados</dd></div>
+<div class="metric"><dt>Global</dt><dd>Entrenamiento en todo el mundo</dd></div>
+</dl>
+</div>
+</section>
+
+<!-- ===== NOSOTROS ===== -->
+<section id="nosotros" class="section">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10">
+<div class="lg:col-span-7">
+<p class="eyebrow">Quiénes somos</p>
+<h2 class="section-title">Simulación y entrenamiento quirúrgico progresivo</h2>
+<p class="section-lead">Somos una empresa argentina. Desde 2020 ofrecemos cursos online de Cirugía Mínimamente Invasiva y ya formamos a más de 300 profesionales en todo el mundo.</p>
+<p class="section-lead">Trabajamos con Mastery Learning: práctica escalonada en modelos cada vez más complejos y devolución constante de instructores. Así llegás al quirófano con más preparación y confianza.</p>
+</div>
+<div class="lg:col-span-5 grid gap-8 lg:border-l lg:border-line lg:pl-10 content-center">
+<div><h3 class="text-xl font-bold text-primary">Misión</h3><p class="mt-2 text-muted leading-relaxed">Diseñar productos y programas para adquirir habilidades técnicas en CMI mediante el entrenamiento continuo, adaptados a los tiempos y capacidades de cada participante.</p></div>
+<div><h3 class="text-xl font-bold text-primary">Visión</h3><p class="mt-2 text-muted leading-relaxed">Crear un método innovador de entrenamiento accesible para todos los cirujanos del mundo.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ===== GIMNASIO PERSONAL ===== -->
+<section id="gimnasio" class="section bg-surface">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+<div>
+<p class="eyebrow">El método</p>
+<h2 class="section-title">Tu Gimnasio Personal de cirugía</h2>
+<p class="section-lead">Armá tu propio espacio de entrenamiento en casa, en el hospital o en un centro de simulación, con el simulador portátil y los materiales de WeTrain.</p>
+<ul class="check-list mt-6"><li>Práctica deliberada y continua</li><li>Sin depender de una torre de laparoscopía</li><li>Sin viajes costosos</li></ul>
+</div>
+<div class="media cover rounded-3xl aspect-[4/5] lg:aspect-auto gym-media"><img src="assets/images/endocamara-2.jpg" alt="Entrenamiento en casa con el simulador portátil MTBox" loading="lazy" onerror="imgFallback(this)"></div>
+</div>
+<ol class="steps mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8" aria-label="Cómo funciona">
+<li><span class="step-num" aria-hidden="true">1</span><h3 class="mt-5 text-lg font-bold">Recibís tu equipo</h3><p class="mt-2 text-muted leading-relaxed">Te llegan el MTBox y el kit a tu domicilio.</p></li>
+<li><span class="step-num" aria-hidden="true">2</span><h3 class="mt-5 text-lg font-bold">Conectás la endocámara</h3><p class="mt-2 text-muted leading-relaxed">Va por USB a tu notebook, sin torre de laparoscopía.</p></li>
+<li><span class="step-num" aria-hidden="true">3</span><h3 class="mt-5 text-lg font-bold">Entrenás a tu ritmo</h3><p class="mt-2 text-muted leading-relaxed">Usás Google Classroom y recibís feedback de instructores.</p></li>
+<li><span class="step-num" aria-hidden="true">4</span><h3 class="mt-5 text-lg font-bold">Avanzás de nivel</h3><p class="mt-2 text-muted leading-relaxed">Pasás del nivel esencial al intermedio y al avanzado.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- ===== CURSOS ===== -->
+<section id="cursos" class="section">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<p class="eyebrow">Formación</p>
+<h2 class="section-title">Cursos de formación</h2>
+<p class="section-lead">Elegí cómo cursar y en qué nivel empezar.</p>
+<div class="mt-10 grid md:grid-cols-2 gap-6">
+<div class="card p-6 sm:p-8"><h3 class="text-xl font-bold text-primary">Online</h3><ul class="check-list mt-5"><li>Sincrónica: encuentros semanales en vivo y meses de seguimiento</li><li>Asincrónica: acceso a Google Classroom</li></ul></div>
+<div class="card p-6 sm:p-8"><h3 class="text-xl font-bold text-primary">Presencial / Híbrida</h3><ul class="check-list mt-5"><li>Práctica en estaciones de simulación</li><li>Acompañamiento de instructores</li></ul></div>
+</div>
+<div class="mt-12 flex flex-wrap gap-2" role="tablist" aria-label="Niveles de los cursos">
+<button type="button" class="pill" role="tab" id="tab-esencial" aria-controls="panel-esencial" aria-selected="true">Esencial</button>
+<button type="button" class="pill" role="tab" id="tab-intermedio" aria-controls="panel-intermedio" aria-selected="false" tabindex="-1">Intermedio</button>
+<button type="button" class="pill" role="tab" id="tab-avanzado" aria-controls="panel-avanzado" aria-selected="false" tabindex="-1">Avanzado</button>
+</div>
+<div id="panel-esencial" role="tabpanel" aria-labelledby="tab-esencial" class="mt-6 fade-in">
+<article class="card grid lg:grid-cols-2"><div class="media aspect-[4/3]">
+<img src="assets/images/kit-esencial.png" alt="Kit de entrenamiento del Nivel Esencial" loading="lazy" onerror="imgFallback(this)">
+</div><div class="p-6 sm:p-10"><h3 class="text-2xl font-bold text-primary">Nivel Esencial</h3><p class="mt-3 text-muted leading-relaxed">Desarrollá la coordinación óculo-motora y bimanual, y la ergonomía.</p><ul class="check-list mt-6">
+<li>Transferencia con osos blando y rígido</li>
+<li>Corte y disección</li>
+<li>Nudo extracorpóreo</li>
+<li>Sutura plana y tubular</li>
+</ul><div class="mt-8 flex flex-wrap gap-3">
+<a class="btn btn-whatsapp btn-sm" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero información sobre el curso: Nivel Esencial."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este curso</span></a>
+<button type="button" class="btn btn-outline btn-sm " data-video="kit-esencial"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+</div></div></article>
+</div>
+<div id="panel-intermedio" role="tabpanel" aria-labelledby="tab-intermedio" class="mt-6 fade-in" hidden>
+<article class="card grid lg:grid-cols-2"><div class="media aspect-[4/3]">
+<img src="assets/images/kit-intermedio.jpg" alt="Kit de entrenamiento del Nivel Intermedio" loading="lazy" onerror="imgFallback(this)">
+</div><div class="p-6 sm:p-10"><h3 class="text-2xl font-bold text-primary">Nivel Intermedio: Nudos y Suturas</h3><p class="mt-3 text-muted leading-relaxed">Consolidá tus destrezas (GOALS) y dominá los nudos.</p><ul class="check-list mt-6">
+<li>Nudos intracorpóreos</li>
+<li>Nudos extracorpóreos</li>
+<li>Programa en 3 módulos</li>
+</ul><div class="mt-8 flex flex-wrap gap-3">
+<a class="btn btn-whatsapp btn-sm" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero información sobre el curso: Nivel Intermedio: Nudos y Suturas."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este curso</span></a>
+<button type="button" class="btn btn-outline btn-sm " data-video="kit-intermedio"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+</div></div></article>
+</div>
+<div id="panel-avanzado" role="tabpanel" aria-labelledby="tab-avanzado" class="mt-6 grid gap-6 fade-in" hidden>
+<article class="card grid lg:grid-cols-2"><div class="media aspect-[4/3]">
+<img src="assets/images/ate-completa.jpg" alt="Modelo neonatal de atresia de esófago completo" loading="lazy" onerror="imgFallback(this)">
+</div><div class="p-6 sm:p-10"><h3 class="text-2xl font-bold text-primary">Nivel Avanzado: Atresia de Esófago (ATE)</h3><p class="mt-3 text-muted leading-relaxed">Prácticas escalonadas en modelos neonatales, en espacios reducidos.</p><ul class="check-list mt-6">
+<li>Fístula</li>
+<li>Ácigos</li>
+<li>Anastomosis</li>
+</ul><div class="mt-8 flex flex-wrap gap-3">
+<a class="btn btn-whatsapp btn-sm" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero información sobre el curso: Nivel Avanzado: Atresia de Esófago (ATE)."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este curso</span></a>
+<button type="button" class="btn btn-outline btn-sm " data-video="ate"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+</div></div></article>
+<article class="card grid lg:grid-cols-2"><div class="media aspect-[4/3]">
+<img src="assets/images/hdc-set-completo.jpg" alt="Set completo del modelo de hernia diafragmática" loading="lazy" onerror="imgFallback(this)">
+</div><div class="p-6 sm:p-10"><h3 class="text-2xl font-bold text-primary">Nivel Avanzado: Hernia Diafragmática (HDC)</h3><p class="mt-3 text-muted leading-relaxed">Corrección de la hernia en modelos neonatales.</p><ul class="check-list mt-6">
+<li>Nudos intracorpóreos</li>
+<li>Nudos extracorpóreos</li>
+</ul><div class="mt-8 flex flex-wrap gap-3">
+<a class="btn btn-whatsapp btn-sm" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero información sobre el curso: Nivel Avanzado: Hernia Diafragmática (HDC)."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este curso</span></a>
+<button type="button" class="btn btn-outline btn-sm " data-video="hdc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+</div></div></article>
+</div>
+<aside class="mt-10 rounded-3xl band-gradient text-white p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div><span class="badge">Próximamente</span><h3 class="mt-4 text-2xl font-bold">Cursos de Cirugía Robótica</h3><p class="mt-2 leading-relaxed">Desarrollo progresivo de habilidades mediante simulación.</p></div>
+<a class="btn btn-light flex-none" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero novedades sobre los cursos de Cirugía Robótica."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Quiero novedades</span></a>
+</aside>
+</div>
+</section>
+
+<!-- ===== SIMULADORES ===== -->
+<section id="simuladores" class="section bg-surface">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<p class="eyebrow">Catálogo</p>
+<h2 class="section-title">Simuladores y productos</h2>
+<p class="section-lead">Equipos, instrumental y materiales para cada etapa de tu entrenamiento.</p>
+<div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filtrar productos">
+<button type="button" class="pill" data-filtro="todos" aria-pressed="true">Todos</button>
+<button type="button" class="pill" data-filtro="portatil" aria-pressed="false">Simulador portátil</button>
+<button type="button" class="pill" data-filtro="instrumental" aria-pressed="false">Instrumental</button>
+<button type="button" class="pill" data-filtro="materiales" aria-pressed="false">Materiales</button>
+<button type="button" class="pill" data-filtro="especializados" aria-pressed="false">Especializados</button>
+</div>
+<p id="filtro-estado" class="sr-only" aria-live="polite"></p>
+<div class="mt-8 grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+<article class="card md:col-span-2 xl:col-span-3 grid lg:grid-cols-2" data-categoria="portatil">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/mtbox-trainer.jpg" alt="Simulador laparoscópico portátil MTBox" loading="lazy" onerror="imgFallback(this)">
+</div>
+<div class="flex flex-wrap gap-2 p-4">
+<button type="button" class="media thumb" aria-pressed="true" aria-label="Ver foto: Simulador laparoscópico portátil MTBox" data-src="assets/images/mtbox-trainer.jpg" data-alt="Simulador laparoscópico portátil MTBox">
+<img src="assets/images/mtbox-trainer.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: MTBox con endocámara USB" data-src="assets/images/mtbox-con-endocamara.jpg" data-alt="MTBox con endocámara USB">
+<img src="assets/images/mtbox-con-endocamara.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: Endocámara USB con luz LED" data-src="assets/images/endocamara-1.jpg" data-alt="Endocámara USB con luz LED">
+<img src="assets/images/endocamara-1.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: Segunda vista de la endocámara USB" data-src="assets/images/endocamara-2.jpg" data-alt="Segunda vista de la endocámara USB">
+<img src="assets/images/endocamara-2.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+</div>
+</div>
+<div class="p-6 sm:p-10 flex flex-col justify-center"><p class="text-sm font-medium text-accent-dark">Simulador portátil</p><h3 class="mt-1 text-2xl sm:text-3xl font-bold text-primary">Simulador Laparoscópico Portátil (MTBox)</h3>
+<ul class="check-list mt-6"><li>Liviano y portátil</li><li>Cubierta flexible y perforable</li><li>Rótula giratoria</li><li>Bandeja multifunción</li><li>Soporte para celular</li><li>Endocámara USB con luz LED incorporada y transmisión sin delay a la notebook</li></ul>
+<div class="mt-8 max-w-sm"><a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Simulador Laparoscópico Portátil (MTBox)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a></div></div>
+</article>
+<article class="card flex flex-col" data-categoria="instrumental">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/instrumental-5mm.jpg" alt="Set de instrumental de videocirugía de 5 mm" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Instrumental opcional</p><h3 class="mt-1 text-xl font-bold text-primary">Set de instrumental de 5 mm</h3><p class="mt-3 mb-6 text-muted leading-relaxed">4 piezas: tijera, Maryland, Grasper y portaagujas. Para niveles esencial e intermedio.</p><div class="mt-auto grid gap-3">
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Set de instrumental de 5 mm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="instrumental">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/instrumental-3mm.jpg" alt="Set de instrumental de videocirugía de 3 mm" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Instrumental opcional</p><h3 class="mt-1 text-xl font-bold text-primary">Set de instrumental de 3 mm</h3><p class="mt-3 mb-6 text-muted leading-relaxed">4 piezas: tijera, Maryland, Grasper y portaagujas. Para nivel avanzado y mini-lap.</p><div class="mt-auto grid gap-3">
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Set de instrumental de 3 mm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="materiales">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/kit-esencial.png" alt="Kit Esencial de entrenamiento" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Materiales de entrenamiento</p><h3 class="mt-1 text-xl font-bold text-primary">Kit Esencial</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Materiales del Nivel Esencial, para uso individual o institucional.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="kit-esencial"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Kit Esencial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="materiales">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/kit-intermedio.jpg" alt="Kit Intermedio de entrenamiento" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Materiales de entrenamiento</p><h3 class="mt-1 text-xl font-bold text-primary">Kit Intermedio</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Materiales del Nivel Intermedio, para uso individual o institucional.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="kit-intermedio"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Kit Intermedio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="materiales">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/ate-completa.jpg" alt="Modelo ATE completo" loading="lazy" onerror="imgFallback(this)">
+</div>
+<div class="flex flex-wrap gap-2 p-4">
+<button type="button" class="media thumb" aria-pressed="true" aria-label="Ver foto: Modelo ATE completo" data-src="assets/images/ate-completa.jpg" data-alt="Modelo ATE completo">
+<img src="assets/images/ate-completa.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: Modelo ATE con cobertura" data-src="assets/images/ate-con-cobertura.jpg" data-alt="Modelo ATE con cobertura">
+<img src="assets/images/ate-con-cobertura.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: Ensamble del modelo ATE" data-src="assets/images/ate-ensamble.jpg" data-alt="Ensamble del modelo ATE">
+<img src="assets/images/ate-ensamble.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Materiales de entrenamiento</p><h3 class="mt-1 text-xl font-bold text-primary">Kit Avanzado ATE</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Materiales para atresia de esófago, para uso individual o institucional.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="ate"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Kit Avanzado ATE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="materiales">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/hdc-set-completo.jpg" alt="Set HDC completo" loading="lazy" onerror="imgFallback(this)">
+</div>
+<div class="flex flex-wrap gap-2 p-4">
+<button type="button" class="media thumb" aria-pressed="true" aria-label="Ver foto: Set HDC completo" data-src="assets/images/hdc-set-completo.jpg" data-alt="Set HDC completo">
+<img src="assets/images/hdc-set-completo.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: Primer detalle del modelo HDC" data-src="assets/images/hdc-detalle-1.jpg" data-alt="Primer detalle del modelo HDC">
+<img src="assets/images/hdc-detalle-1.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+<button type="button" class="media thumb" aria-pressed="false" aria-label="Ver foto: Segundo detalle del modelo HDC" data-src="assets/images/hdc-detalle-2.jpg" data-alt="Segundo detalle del modelo HDC">
+<img src="assets/images/hdc-detalle-2.jpg" alt="" loading="lazy" onerror="imgFallback(this)">
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Materiales de entrenamiento</p><h3 class="mt-1 text-xl font-bold text-primary">Kit Avanzado HDC</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Materiales para hernia diafragmática, para uso individual o institucional.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="hdc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Kit Avanzado HDC"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="especializados">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/pectus-hammock.jpg" alt="Simulador de Pectus Excavatum Hammock" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Pectus Excavatum</p><h3 class="mt-1 text-xl font-bold text-primary">Pectus: Hammock</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Modelo impreso en 3D con silicona flexible.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="pectus-hammock"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Pectus: Hammock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="especializados">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/pectus-elevacion-esternal.jpg" alt="Simulador de Pectus Excavatum para elevación esternal" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Pectus Excavatum</p><h3 class="mt-1 text-xl font-bold text-primary">Pectus: Elevación Esternal</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Modelo impreso en 3D con silicona flexible.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="pectus-elevacion"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Pectus: Elevación Esternal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="especializados">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/pectus-implantes.jpg" alt="Simulador de Pectus Excavatum para implantes" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Pectus Excavatum</p><h3 class="mt-1 text-xl font-bold text-primary">Pectus: Implantes</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Modelo impreso en 3D con silicona flexible.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="pectus-implantes"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Pectus: Implantes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="especializados">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/pectus-completo.jpg" alt="Simulador completo de Pectus Excavatum" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Pectus Excavatum</p><h3 class="mt-1 text-xl font-bold text-primary">Pectus: Simulador Completo</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Modelo impreso en 3D con silicona flexible.</p><div class="mt-auto grid gap-3">
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Pectus: Simulador Completo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="especializados">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/crio-endoscopica.jpg" alt="Simulador endoscópico de crioanalgesia" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Crioanalgesia</p><h3 class="mt-1 text-xl font-bold text-primary">Crioanalgesia: Simulador Endoscópico</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Simulador toracoscópico.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="crio-endoscopica"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Crioanalgesia: Simulador Endoscópico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+<article class="card flex flex-col" data-categoria="especializados">
+<div data-galeria><div class="media aspect-[4/3]" data-principal>
+<img src="assets/images/crio-percutanea.png" alt="Simulador percutáneo de crioanalgesia" loading="lazy" onerror="imgFallback(this)">
+</div>
+</div>
+<div class="p-6 flex flex-col grow"><p class="text-sm font-medium text-accent-dark">Crioanalgesia</p><h3 class="mt-1 text-xl font-bold text-primary">Crioanalgesia: Simulador Percutáneo</h3><p class="mt-3 mb-6 text-muted leading-relaxed">Simulador para punción guiada.</p><div class="mt-auto grid gap-3">
+<button type="button" class="btn btn-outline btn-sm w-full" data-video="crio-percutanea"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Ver video</span></button>
+<a class="btn btn-whatsapp btn-sm w-full" href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-producto="Crioanalgesia: Simulador Percutáneo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por este producto</span></a>
+</div></div></article>
+</div>
+</div>
+</section>
+
+<!-- ===== INSTITUCIONES ===== -->
+<section id="instituciones" class="section band-gradient text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7">
+<p class="eyebrow eyebrow-light">Instituciones y empresas</p>
+<h2 class="section-title" style="color:#fff">Simulación a medida para tu institución o empresa</h2>
+<p class="mt-5 text-lg leading-relaxed max-w-2xl">Diseñamos y fabricamos simuladores personalizados según el procedimiento, la patología o la tecnología que necesites entrenar.</p>
+<div class="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
+<a class="btn btn-light" href="#contacto" data-interes="Simulación a medida">Solicitar reunión o presupuesto</a>
+<a class="btn btn-whatsapp " href="https://wa.me/5491130211129" target="_blank" rel="noopener" data-wa-msg="Hola WeTrain, quiero una reunión o presupuesto por simulación a medida."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por WhatsApp</span></a>
+</div>
+</div>
+<ul class="lg:col-span-5 font-display text-xl font-semibold">
+<li class="py-4 border-b border-secondary">Hospitales</li><li class="py-4 border-b border-secondary">Sociedades científicas</li><li class="py-4 border-b border-secondary">Centros de simulación</li><li class="py-4">Empresas médicas</li>
+</ul>
+</div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section id="contacto" class="section">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12">
+<div class="lg:col-span-5 min-w-0">
+<p class="eyebrow">Contacto</p>
+<h2 class="section-title">Contanos qué querés entrenar</h2>
+<p class="section-lead">Escribinos por el formulario, WhatsApp o email.</p>
+<dl class="mt-8 grid gap-5">
+<div><dt class="text-sm text-muted">WhatsApp</dt><dd><a class="inline-block py-1 text-lg font-semibold text-secondary hover:underline" href="https://wa.me/5491130211129" data-wa-msg="Hola WeTrain, quiero hacer una consulta.">+54 9 11 3021-1129</a></dd></div>
+<div><dt class="text-sm text-muted">Email</dt><dd><a class="inline-block py-1 text-lg font-semibold text-secondary hover:underline" href="mailto:soporte@wetrainsimulation.com" >soporte@wetrainsimulation.com</a></dd></div>
+<div><dt class="text-sm text-muted">Instagram</dt><dd><a class="inline-block py-1 text-lg font-semibold text-secondary hover:underline" href="https://www.instagram.com/wetrainsimulation" target="_blank" rel="noopener">@wetrainsimulation</a></dd></div>
+<div><dt class="text-sm text-muted">TikTok</dt><dd><a class="inline-block py-1 text-lg font-semibold text-secondary hover:underline" href="https://www.tiktok.com/@wetrainsimulation" target="_blank" rel="noopener">@wetrainsimulation</a></dd></div>
+</dl>
+</div>
+<form id="form-contacto" class="lg:col-span-7 card p-6 sm:p-10 grid sm:grid-cols-2 gap-5" novalidate>
+<input type="checkbox" name="botcheck" class="sr-trap hidden" tabindex="-1" autocomplete="off">
+<div class="field"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required aria-describedby="nombre-error"><p class="field-error" id="nombre-error" hidden></p></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="field-error" id="email-error" hidden></p></div>
+<div class="field"><label for="especialidad">Especialidad / Institución</label><input id="especialidad" name="especialidad"  required aria-describedby="especialidad-error"><p class="field-error" id="especialidad-error" hidden></p></div>
+<div class="field"><label for="pais">País</label><input id="pais" name="pais" autocomplete="country-name" required aria-describedby="pais-error"><p class="field-error" id="pais-error" hidden></p></div>
+<div class="field sm:col-span-2"><label for="interes">Interés</label><select id="interes" name="interes" required aria-describedby="interes-error"><option value="">Elegí una opción</option><option value="Cursos">Cursos</option><option value="Simuladores">Simuladores</option><option value="Simulación a medida">Simulación a medida</option></select><p class="field-error" id="interes-error" hidden></p></div>
+<div class="field sm:col-span-2"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="mensaje-error"></textarea><p class="field-error" id="mensaje-error" hidden></p></div>
+<div class="sm:col-span-2 flex flex-col sm:flex-row flex-wrap gap-3"><button id="form-enviar" type="submit" class="btn btn-primary">Enviar consulta</button><button id="form-wa" type="button" class="btn btn-outline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Enviar por WhatsApp</span></button></div>
+<p id="form-estado" class="form-status sm:col-span-2" role="status" hidden></p>
+</form>
+</div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-primary-dark text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-28 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+<div><span class="logo-plate"><img src="assets/images/logo.png" alt="WeTrain Simulation" class="logo-img" onerror="imgFallback(this)"></span><p class="mt-5 leading-relaxed">Simulación y entrenamiento en Cirugía Mínimamente Invasiva.</p></div>
+<nav class="grid content-start gap-1" aria-label="Pie de página">
+<a class="py-1.5 hover:underline" href="#nosotros">Nosotros</a>
+<a class="py-1.5 hover:underline" href="#gimnasio">Gimnasio Personal</a>
+<a class="py-1.5 hover:underline" href="#cursos">Cursos</a>
+<a class="py-1.5 hover:underline" href="#simuladores">Simuladores</a>
+<a class="py-1.5 hover:underline" href="#instituciones">Instituciones</a>
+<a class="py-1.5 hover:underline" href="#contacto">Contacto</a>
+</nav>
+<div class="grid content-start gap-1 min-w-0"><a class="py-1.5 hover:underline" href="https://wa.me/5491130211129" data-wa-msg="Hola WeTrain, quiero hacer una consulta.">+54 9 11 3021-1129</a><a class="py-1.5 hover:underline" href="mailto:soporte@wetrainsimulation.com">soporte@wetrainsimulation.com</a><a class="py-1.5 hover:underline" href="https://wetrainsimulation.com/">wetrainsimulation.com</a></div>
+<div class="grid content-start gap-1"><a class="py-1.5 hover:underline" href="https://www.instagram.com/wetrainsimulation" target="_blank" rel="noopener">Instagram: @wetrainsimulation</a><a class="py-1.5 hover:underline" href="https://www.tiktok.com/@wetrainsimulation" target="_blank" rel="noopener">TikTok: @wetrainsimulation</a></div>
+<p class="sm:col-span-2 lg:col-span-4 pt-6 border-t border-primary text-sm">© <span id="anio">2026</span> WeTrain Simulation</p>
+</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5491130211129" data-wa-msg="Hola WeTrain, quiero hacer una consulta." aria-label="Hablar por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg></a>
+
+<!-- ===== MODAL DE VIDEO ===== -->
+<dialog id="video-modal" class="video-modal" aria-labelledby="video-titulo">
+<div class="flex items-center justify-between gap-4 p-4 sm:px-6"><h2 id="video-titulo" class="text-lg font-bold text-primary"></h2><button id="video-cerrar" type="button" class="btn btn-outline btn-sm">Cerrar</button></div>
+<div id="video-opciones" class="flex flex-wrap gap-2 px-4 sm:px-6 pb-4" role="group" aria-label="Elegir video" hidden></div>
+<div id="video-marco" class="video-frame"></div>
+<div class="p-4 sm:px-6 flex flex-wrap gap-3"><a id="video-wa" class="btn btn-whatsapp btn-sm" href="https://wa.me/5491130211129" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.500L3 21Z"/><path fill="currentColor" stroke="none" d="M9 7.500c-.8.1-1.500 1-1.400 2 .3 3 3.600 6.300 6.800 6.600 1 .1 1.900-.6 2-1.400v-.6l-2.200-1.100-1 1.100a6.500 6.500 0 0 1-3.200-3.200l1.100-1L10 7.600 9 7.500Z"/></svg><span>Consultar por WhatsApp</span></a></div>
+</dialog>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n-en.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
